@@ -30,3 +30,4 @@ end
 
 hl.on("window.open", apply_pip_rules)
 hl.on("window.title", apply_pip_rules)
+

@@ -14,3 +14,9 @@ hl.monitor({
   scale = 1.0,
 })
 
+hl.window_rule({
+    match = {
+        class = "^(GeForceNOW|.*geforcenow.*)$",
+    },
+    confine_pointer = true,
+})

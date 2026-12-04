@@ -35,7 +35,12 @@
     "sound": true,
     "soundFile": "/home/yans/.local/share/serpantinum/src/assets/sounds/notifications/Progress.wav",
     "showEmptyGraphic": true,
-    "rightClickClose": true
+    "rightClickClose": true,
+    "defaultStyle": "classic",
+    "screenshotStyle": "classic",
+    "weatherStyle": "classic",
+    "batteryStyle": "classic",
+    "updateStyle": "classic"
   },
   "launcher": {
     "position": "center",
@@ -43,7 +48,8 @@
     "itemCount": 6,
     "terminalCommand": "kitty -e",
     "smartRanking": true,
-    "searchProvider": "google"
+    "searchProvider": "google",
+    "appLayout": "grid"
   },
   "dock": {
     "enabled": false,
@@ -169,9 +175,9 @@
       ]
     },
     "menuStyle": "icon",
-    "workspacesStyle": "pills",
-    "sysmonStyle": "circle",
-    "batStyle": "text",
+    "workspacesStyle": "morph",
+    "sysmonStyle": "wave",
+    "batStyle": "button",
     "workspaceCount": 5,
     "timeStyle": "material",
     "timeShowDate": true,
@@ -196,7 +202,10 @@
     "menuItems": [
       "settings",
       "launcher"
-    ]
+    ],
+    "mediaStyle": "classic",
+    "weatherStyle": "default",
+    "trayStyle": "default"
   },
   "idle": {
     "manualInhibit": false,
@@ -208,33 +217,33 @@
     "fontFamily": "0xProto Nerd Font",
     "borderRadius": 8,
     "elementOpacity": 100,
-    "blurBackground": false,
+    "blurBackground": true,
     "blurStyle": "blur",
     "activePreset": "Matugen",
     "matugen": true,
     "colors": {
-      "base": "#000000",
-      "blue": "#ffffff",
-      "crust": "#000000",
-      "green": "#ffffff",
-      "mantle": "#050505",
-      "maroon": "#808080",
-      "mauve": "#d0d0d0",
-      "overlay0": "#5a5a5a",
-      "overlay1": "#7a7a7a",
-      "overlay2": "#9a9a9a",
-      "peach": "#cccccc",
-      "pink": "#e0e0e0",
-      "red": "#a0a0a0",
-      "sapphire": "#e0e0e0",
-      "subtext0": "#a0a0a0",
-      "subtext1": "#c0c0c0",
-      "surface0": "#1a1a1a",
-      "surface1": "#2a2a2a",
-      "surface2": "#3a3a3a",
-      "teal": "#c0c0c0",
-      "text": "#ffffff",
-      "yellow": "#ffffff"
+      "base": "#0f2419",
+      "blue": "#a8d8f0",
+      "crust": "#08160f",
+      "green": "#3fae5a",
+      "mantle": "#0b1d14",
+      "maroon": "#a3162b",
+      "mauve": "#d92f43",
+      "overlay0": "#4d7560",
+      "overlay1": "#668c77",
+      "overlay2": "#80a28f",
+      "peach": "#e5975a",
+      "pink": "#f4a6b4",
+      "red": "#d62839",
+      "sapphire": "#7cc0e3",
+      "subtext0": "#c9d6cc",
+      "subtext1": "#e3e9e2",
+      "surface0": "#173323",
+      "surface1": "#1f402d",
+      "surface2": "#2a4f39",
+      "teal": "#5cc9a7",
+      "text": "#fdf8ee",
+      "yellow": "#f6c945"
     },
     "apps": [
       "btop",
@@ -249,7 +258,8 @@
       "vscode",
       "zen-browser"
     ],
-    "mode": "dark"
+    "mode": "dark",
+    "christmasDecorations": false
   },
   "wallpaperTransition": {
     "mode": "custom",
