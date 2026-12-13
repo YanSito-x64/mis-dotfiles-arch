@@ -74,3 +74,4 @@ hl.bind("XF86Display", hl.dsp.exec_cmd("hyprmod"))
 
 -- Discord
 hl.bind("XF86NotificationCenter", hl.dsp.exec_cmd("equibop"))
+

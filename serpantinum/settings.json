@@ -136,11 +136,11 @@
     }
   },
   "bar": {
-    "position": "top",
+    "position": "right",
     "width": 100,
-    "height": 38,
-    "style": "modular",
-    "distinctPills": true,
+    "height": 40,
+    "style": "fill",
+    "distinctPills": false,
     "centerByEdges": true,
     "time": {
       "format": "hh:mm AP"
@@ -154,9 +154,7 @@
     },
     "modules": {
       "left": [
-        "workspaces",
-        "media",
-        "vis"
+        "workspaces"
       ],
       "center": [
         "timedate",
@@ -165,7 +163,6 @@
       "right": [
         [
           "tray",
-          "sysmon",
           "kb",
           "wifi",
           "bt",
@@ -175,37 +172,38 @@
       ]
     },
     "menuStyle": "icon",
-    "workspacesStyle": "morph",
-    "sysmonStyle": "wave",
+    "workspacesStyle": "numbers",
+    "sysmonStyle": "circle",
     "batStyle": "button",
     "workspaceCount": 5,
-    "timeStyle": "material",
+    "timeStyle": "classic",
     "timeShowDate": true,
-    "visAlignment": "center",
+    "visAlignment": "right",
     "visContinuous": true,
     "sysmonStats": [
       "cpu",
       "ram",
       "temp"
     ],
-    "wifiStyle": "button",
+    "wifiStyle": "text",
     "wifiShowName": false,
     "btShowName": false,
-    "btStyle": "button",
-    "volStyle": "button",
+    "btStyle": "text",
+    "volStyle": "text",
     "volShowPercent": false,
-    "kbStyle": "button",
+    "kbStyle": "text",
     "mediaInfoMode": "duration",
     "mediaShowControls": true,
     "mediaShowIcon": true,
-    "mediaHideWhenIdle": false,
+    "mediaHideWhenIdle": true,
     "menuItems": [
       "settings",
       "launcher"
     ],
     "mediaStyle": "classic",
     "weatherStyle": "default",
-    "trayStyle": "default"
+    "trayStyle": "default",
+    "visAccent": "mauve"
   },
   "idle": {
     "manualInhibit": false,
